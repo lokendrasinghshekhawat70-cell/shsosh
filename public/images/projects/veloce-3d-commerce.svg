@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#060813" />
+  <circle cx="400" cy="240" r="190" fill="#8b5cf6" opacity="0.12" />
+  <rect x="65" y="45" width="670" height="410" rx="18" fill="#0c1020" stroke="#a855f7" stroke-opacity="0.4" stroke-width="2" />
+  <!-- Sleek 3D Hypercar Silhouette -->
+  <path d="M135 285 C175 230, 275 190, 410 190 C520 190, 615 225, 655 268 L670 295 L125 295 Z" fill="rgba(56,189,248,0.12)" stroke="#38bdf8" stroke-width="2.5" />
+  <path d="M245 232 C295 200, 430 198, 495 232 Z" fill="rgba(168,85,247,0.22)" stroke="#c084fc" stroke-width="1.5" />
+  <circle cx="235" cy="298" r="36" fill="#070a14" stroke="#38bdf8" stroke-width="3" />
+  <circle cx="235" cy="298" r="14" fill="#38bdf8" opacity="0.5" />
+  <circle cx="565" cy="298" r="36" fill="#070a14" stroke="#a855f7" stroke-width="3" />
+  <circle cx="565" cy="298" r="14" fill="#a855f7" opacity="0.5" />
+  <!-- Configurator Controls -->
+  <rect x="115" y="365" width="570" height="58" rx="14" fill="rgba(15,23,42,0.9)" stroke="rgba(255,255,255,0.1)" />
+  <circle cx="165" cy="394" r="12" fill="#06b6d4" stroke="#ffffff" stroke-width="2" />
+  <circle cx="205" cy="394" r="12" fill="#a855f7" />
+  <circle cx="245" cy="394" r="12" fill="#f43f5e" />
+  <circle cx="285" cy="394" r="12" fill="#e2e8f0" />
+  <rect x="520" y="376" width="142" height="36" rx="18" fill="#06b6d4" />
+  <text x="548" y="399" fill="#050816" font-size="13" font-family="sans-serif" font-weight="bold">CONFIGURE 3D</text>
+</svg>

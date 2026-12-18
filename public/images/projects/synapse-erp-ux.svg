@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <rect width="800" height="500" fill="#050814" />
+  <circle cx="620" cy="140" r="180" fill="#06b6d4" opacity="0.09" />
+  <!-- ERP Command Center -->
+  <rect x="65" y="48" width="670" height="404" rx="20" fill="#0a1022" stroke="#38bdf8" stroke-opacity="0.35" stroke-width="2" />
+  <!-- Topology Graph -->
+  <path d="M180 210 L360 150 L540 210 M360 150 L360 280 M180 210 L360 280 L540 210" stroke="#38bdf8" stroke-width="2" stroke-opacity="0.55" />
+  <circle cx="180" cy="210" r="24" fill="#0f172a" stroke="#06b6d4" stroke-width="2.5" />
+  <circle cx="360" cy="150" r="28" fill="#0f172a" stroke="#a855f7" stroke-width="2.5" />
+  <circle cx="540" cy="210" r="24" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+  <circle cx="360" cy="280" r="24" fill="#0f172a" stroke="#10b981" stroke-width="2.5" />
+  <!-- Bottom Table Rows -->
+  <rect x="100" y="340" width="600" height="36" rx="8" fill="rgba(255,255,255,0.04)" />
+  <rect x="100" y="388" width="600" height="36" rx="8" fill="rgba(56,189,248,0.07)" />
+  <rect x="118" y="352" width="120" height="12" rx="4" fill="#38bdf8" opacity="0.7" />
+  <rect x="118" y="400" width="140" height="12" rx="4" fill="#a855f7" opacity="0.7" />
+</svg>

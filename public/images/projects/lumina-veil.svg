@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="0" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070518" />
+      <stop offset="100%" stop-color="#170c36" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg2)" />
+  <!-- Bioluminescent Portal Moon -->
+  <circle cx="580" cy="145" r="88" fill="#06b6d4" opacity="0.16" />
+  <circle cx="580" cy="145" r="56" fill="#38bdf8" opacity="0.25" stroke="#38bdf8" stroke-width="2" />
+  <!-- Parallax Cavern Layers -->
+  <path d="M0 330 L150 250 L290 315 L440 215 L610 295 L800 230 L800 500 L0 500 Z" fill="#0d132b" />
+  <path d="M0 390 L210 325 L380 375 L550 310 L800 365 L800 500 L0 500 Z" fill="#060a18" />
+  <!-- Floating Ancient Monoliths -->
+  <polygon points="180,120 214,142 204,250 168,236" fill="rgba(168,85,247,0.2)" stroke="#c084fc" stroke-width="2" />
+  <polygon points="310,155 336,172 328,255 298,242" fill="rgba(56,189,248,0.2)" stroke="#38bdf8" stroke-width="2" />
+  <!-- Glowing Explorer -->
+  <circle cx="385" cy="322" r="14" fill="#38bdf8" />
+  <path d="M366 368 L385 334 L404 368 Z" fill="#c084fc" />
+  <path d="M398 340 L440 315" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" />
+  <!-- Bioluminescent Particles -->
+  <circle cx="130" cy="180" r="4" fill="#38bdf8" />
+  <circle cx="460" cy="160" r="3" fill="#c084fc" />
+  <circle cx="690" cy="260" r="4" fill="#06b6d4" />
+  <circle cx="260" cy="310" r="3" fill="#38bdf8" />
+  <!-- 2D Game HUD -->
+  <rect x="28" y="24" width="160" height="36" rx="10" fill="rgba(7,5,24,0.8)" stroke="rgba(192,132,252,0.4)" />
+  <circle cx="50" cy="42" r="9" fill="#06b6d4" />
+  <rect x="68" y="38" width="102" height="8" rx="4" fill="#c084fc" />
+</svg>

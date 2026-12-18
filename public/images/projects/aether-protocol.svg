@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="bg1" x1="0" y1="0" x2="800" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#050816" />
+      <stop offset="100%" stop-color="#1a0b2e" />
+    </linearGradient>
+    <linearGradient id="beam" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.45" />
+      <stop offset="100%" stop-color="#8b5cf6" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#bg1)" />
+  <!-- Cyberpunk Skyline -->
+  <rect x="40" y="160" width="70" height="340" fill="#0b1124" stroke="#38bdf8" stroke-opacity="0.25" />
+  <rect x="128" y="95" width="95" height="405" fill="#0e1530" stroke="#8b5cf6" stroke-opacity="0.3" />
+  <rect x="245" y="190" width="72" height="310" fill="#090f22" />
+  <rect x="480" y="105" width="110" height="395" fill="#0d142c" stroke="#06b6d4" stroke-opacity="0.35" />
+  <rect x="615" y="165" width="82" height="335" fill="#0b1124" stroke="#a855f7" stroke-opacity="0.25" />
+  <rect x="715" y="210" width="55" height="290" fill="#080c1c" />
+  <!-- Neon Windows -->
+  <g fill="#38bdf8" opacity="0.45">
+    <rect x="148" y="120" width="14" height="6" />
+    <rect x="172" y="120" width="14" height="6" />
+    <rect x="148" y="140" width="14" height="6" />
+    <rect x="505" y="130" width="20" height="6" />
+    <rect x="540" y="130" width="20" height="6" />
+    <rect x="505" y="152" width="20" height="6" />
+  </g>
+  <!-- Volumetric Beam & Perspective Floor -->
+  <polygon points="340,0 460,0 530,500 270,500" fill="url(#beam)" />
+  <path d="M0 370 L800 370 M0 420 L800 420 M180 350 L40 500 M320 350 L260 500 M480 350 L540 500 M620 350 L760 500" stroke="#38bdf8" stroke-opacity="0.22" />
+  <!-- Armored Cyber Character -->
+  <g transform="translate(345, 200)">
+    <polygon points="55,0 88,30 76,130 34,130 22,30" fill="#0f172a" stroke="#38bdf8" stroke-width="2.5" />
+    <rect x="38" y="20" width="34" height="10" rx="4" fill="#06b6d4" />
+    <path d="M22 48 L0 95 M88 48 L110 95" stroke="#a855f7" stroke-width="4" stroke-linecap="round" />
+    <circle cx="55" cy="70" r="10" fill="#38bdf8" opacity="0.8" />
+  </g>
+  <!-- Game HUD Overlay -->
+  <rect x="28" y="24" width="210" height="52" rx="12" fill="rgba(5,8,22,0.78)" stroke="rgba(56,189,248,0.4)" />
+  <rect x="44" y="40" width="130" height="8" rx="4" fill="#06b6d4" />
+  <rect x="44" y="54" width="90" height="6" rx="3" fill="#a855f7" />
+  <circle cx="400" cy="250" r="36" stroke="#38bdf8" stroke-opacity="0.4" stroke-dasharray="6 6" />
+  <circle cx="400" cy="250" r="3" fill="#06b6d4" />
+</svg>
