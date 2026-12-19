@@ -65,6 +65,11 @@ export default function TestimonialsSection() {
                   <div className="text-sm text-cyan-300">
                     {active.role} &bull; <span className="text-slate-400">{active.company}</span>
                   </div>
+                  {active.projectType && (
+                    <div className="mt-0.5 text-xs font-mono text-purple-300">
+                      Project: {active.projectType}
+                    </div>
+                  )}
                 </div>
               </div>
             </motion.div>

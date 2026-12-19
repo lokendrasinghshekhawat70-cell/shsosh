@@ -152,7 +152,6 @@ export function ServiceIllustration({ type }) {
       );
 
     case 'marketing':
-    default:
       return (
         <svg viewBox="0 0 400 220" className="w-full h-full object-cover" fill="none">
           <rect width="400" height="220" fill="#070b1a" />
@@ -167,6 +166,54 @@ export function ServiceIllustration({ type }) {
           <circle cx="295" cy="48" r="7" fill="#06b6d4" />
           {/* Orbit Ring */}
           <ellipse cx="275" cy="126" rx="52" ry="20" transform="rotate(-18 275 126)" stroke="#c084fc" strokeWidth="1.4" opacity="0.7" />
+        </svg>
+      );
+
+    case 'ecommerce':
+      return (
+        <svg viewBox="0 0 400 220" className="w-full h-full object-cover" fill="none">
+          <rect width="400" height="220" fill="#060a18" />
+          <circle cx="200" cy="110" r="82" fill="#3b82f6" opacity="0.12" />
+          <rect x="85" y="34" width="230" height="152" rx="14" fill="rgba(13,18,36,0.92)" stroke="#38bdf8" strokeWidth="1.8" />
+          <rect x="104" y="54" width="84" height="86" rx="10" fill="rgba(56,189,248,0.14)" stroke="#06b6d4" strokeWidth="1.2" />
+          <rect x="202" y="54" width="94" height="12" rx="4" fill="#38bdf8" opacity="0.85" />
+          <rect x="202" y="76" width="76" height="8" rx="4" fill="#334155" />
+          <rect x="202" y="94" width="60" height="8" rx="4" fill="#334155" />
+          <rect x="202" y="114" width="94" height="26" rx="8" fill="rgba(139,92,246,0.28)" stroke="#a855f7" strokeWidth="1.2" />
+          <rect x="104" y="152" width="192" height="18" rx="6" fill="rgba(255,255,255,0.05)" />
+        </svg>
+      );
+
+    case 'seo':
+      return (
+        <svg viewBox="0 0 400 220" className="w-full h-full object-cover" fill="none">
+          <rect width="400" height="220" fill="#060b18" />
+          <circle cx="215" cy="105" r="78" fill="#10b981" opacity="0.1" />
+          <rect x="75" y="42" width="190" height="136" rx="14" fill="rgba(13,18,36,0.92)" stroke="#38bdf8" strokeWidth="1.6" />
+          <rect x="94" y="62" width="130" height="14" rx="5" fill="rgba(16,185,129,0.25)" stroke="#10b981" strokeWidth="1" />
+          <rect x="94" y="88" width="150" height="8" rx="4" fill="#334155" />
+          <rect x="94" y="106" width="125" height="8" rx="4" fill="#334155" />
+          <path d="M94 152 L134 134 L168 140 L214 114 L244 120" stroke="#10b981" strokeWidth="2.5" strokeLinecap="round" />
+          <circle cx="282" cy="108" r="34" fill="rgba(10,15,32,0.9)" stroke="#06b6d4" strokeWidth="3" />
+          <path d="M306 132 L334 160" stroke="#06b6d4" strokeWidth="5" strokeLinecap="round" />
+        </svg>
+      );
+
+    case 'ai':
+    default:
+      return (
+        <svg viewBox="0 0 400 220" className="w-full h-full object-cover" fill="none">
+          <rect width="400" height="220" fill="#070a19" />
+          <circle cx="200" cy="110" r="85" fill="#8b5cf6" opacity="0.14" />
+          <path d="M100 110 L165 65 M100 110 L165 155 M235 65 L300 110 M235 155 L300 110 M165 65 L235 65 M165 155 L235 155" stroke="#38bdf8" strokeWidth="1.5" opacity="0.5" />
+          <circle cx="200" cy="110" r="36" fill="rgba(15,23,42,0.95)" stroke="#a855f7" strokeWidth="2.2" />
+          <circle cx="200" cy="110" r="16" fill="rgba(6,182,212,0.28)" stroke="#06b6d4" strokeWidth="1.8" />
+          <circle cx="100" cy="110" r="10" fill="#06b6d4" />
+          <circle cx="300" cy="110" r="10" fill="#a855f7" />
+          <circle cx="165" cy="65" r="7" fill="#38bdf8" />
+          <circle cx="235" cy="65" r="7" fill="#c084fc" />
+          <circle cx="165" cy="155" r="7" fill="#38bdf8" />
+          <circle cx="235" cy="155" r="7" fill="#c084fc" />
         </svg>
       );
   }

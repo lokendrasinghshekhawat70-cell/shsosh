@@ -4,14 +4,13 @@ import { motion } from 'framer-motion';
 import { CheckCircle2, ArrowRight } from 'lucide-react';
 import PageWrapper from '../components/common/PageWrapper';
 import SectionHeading from '../components/common/SectionHeading';
-import WorkProcessSection from '../components/sections/WorkProcessSection';
 import { ServiceIllustration } from '../components/visuals/TechIllustrations';
 import { SERVICES } from '../data/companyData';
 
 export default function ServicesPage() {
   return (
     <PageWrapper>
-      <section className="pt-32 pb-20 bg-transparent">
+      <section className="pt-36 pb-20 bg-transparent">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <SectionHeading
             badge="Full-Spectrum Capabilities"
@@ -76,7 +75,6 @@ export default function ServicesPage() {
           </div>
         </div>
       </section>
-      <WorkProcessSection />
     </PageWrapper>
   );
 }

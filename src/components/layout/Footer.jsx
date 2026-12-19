@@ -1,7 +1,8 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
-import { Hexagon, Mail, Phone, MapPin } from 'lucide-react';
+import { Mail, Phone, MapPin } from 'lucide-react';
 import { GithubIcon, LinkedinIcon, TwitterIcon, DribbbleIcon, YoutubeIcon } from '../common/SocialIcons';
+import ShsoshLogo from '../common/ShsoshLogo';
 import { COMPANY_INFO, SERVICES } from '../../data/companyData';
 
 const CURRENT_YEAR = new Date().getFullYear();
@@ -16,14 +17,8 @@ export default function Footer() {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-10 pb-12 border-b border-white/10">
           {/* Brand Column */}
           <div className="space-y-4">
-            <Link to="/" className="inline-flex items-center gap-2.5">
-              <div className="flex h-10 w-10 items-center justify-center rounded-xl bg-gradient-to-br from-cyan-500/20 to-purple-600/20 border border-cyan-400/35">
-                <Hexagon className="h-5 w-5 text-cyan-400" />
-              </div>
-              <span className="font-display text-xl font-bold text-white">
-                {COMPANY_INFO.name}
-                <span className="text-cyan-400">.</span>
-              </span>
+            <Link to="/" className="inline-flex items-center">
+              <ShsoshLogo size="lg" />
             </Link>
             <p className="text-sm text-slate-400 leading-relaxed">
               {COMPANY_INFO.description}
@@ -62,9 +57,14 @@ export default function Footer() {
               {[
                 { label: 'Home', to: '/' },
                 { label: 'About Us', to: '/about' },
-                { label: 'Our Services', to: '/services' },
-                { label: 'Portfolio', to: '/portfolio' },
+                { label: 'Services', to: '/services' },
+                { label: 'Our Projects', to: '/portfolio' },
+                { label: 'Blog', to: '/blog' },
                 { label: 'Game Showcase', to: '/games' },
+                { label: 'Why Choose Us', to: '/why-us' },
+                { label: 'Work Process', to: '/process' },
+                { label: 'Testimonials', to: '/testimonials' },
+                { label: 'FAQ', to: '/faq' },
                 { label: 'Contact Us', to: '/contact' },
               ].map((link) => (
                 <li key={link.to}>

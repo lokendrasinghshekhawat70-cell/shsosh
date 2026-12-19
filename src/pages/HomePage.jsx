@@ -1,27 +1,29 @@
 import React from 'react';
 import PageWrapper from '../components/common/PageWrapper';
 import HeroSection from '../components/sections/HeroSection';
-import AboutSection from '../components/sections/AboutSection';
+import {
+  GameDreamsSection,
+  DomainsSection,
+  SupportCtaSection,
+} from '../components/sections/HomeHighlightsSection';
 import ServicesSection from '../components/sections/ServicesSection';
-import PortfolioSection from '../components/sections/PortfolioSection';
 import GameShowcaseSection from '../components/sections/GameShowcaseSection';
-import WorkProcessSection from '../components/sections/WorkProcessSection';
 import WhyChooseUsSection from '../components/sections/WhyChooseUsSection';
 import TestimonialsSection from '../components/sections/TestimonialsSection';
-import ContactSection from '../components/sections/ContactSection';
+import FaqSection from '../components/sections/FaqSection';
 
 export default function HomePage() {
   return (
     <PageWrapper>
       <HeroSection />
-      <AboutSection />
+      <GameDreamsSection />
       <ServicesSection />
-      <PortfolioSection />
+      <DomainsSection />
       <GameShowcaseSection />
-      <WorkProcessSection />
       <WhyChooseUsSection />
       <TestimonialsSection />
-      <ContactSection />
+      <FaqSection />
+      <SupportCtaSection />
     </PageWrapper>
   );
 }

@@ -67,7 +67,7 @@ export default function PortfolioSection() {
                 transition={{ duration: 0.35 }}
                 className="group gradient-border-card rounded-3xl overflow-hidden flex flex-col hover:-translate-y-1.5 transition-transform duration-300"
               >
-                <div className="relative h-52 overflow-hidden bg-slate-950">
+                <div className="relative h-56 overflow-hidden bg-slate-950">
                   <img
                     src={project.image}
                     alt={`${project.name} preview`}
@@ -75,6 +75,16 @@ export default function PortfolioSection() {
                     className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-[#0d1224] via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-slate-950/60 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center">
+                    <button
+                      type="button"
+                      onClick={() => setSelectedProject({ ...project, index: idx })}
+                      className="inline-flex items-center gap-2 px-5 py-2.5 rounded-full text-xs font-semibold text-white bg-gradient-to-r from-cyan-500 to-purple-600 shadow-lg"
+                    >
+                      View Project
+                      <ArrowUpRight className="w-4 h-4" />
+                    </button>
+                  </div>
                   <span className="absolute top-4 left-4 px-3 py-1 rounded-full text-xs font-mono bg-slate-950/80 border border-cyan-400/35 text-cyan-300 backdrop-blur-md">
                     {project.category}
                   </span>

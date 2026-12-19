@@ -1,0 +1,112 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 680" fill="none">
+  <defs>
+    <radialGradient id="hGlow1" cx="50%" cy="45%" r="50%">
+      <stop offset="0%" stop-color="#06b6d4" stop-opacity="0.35" />
+      <stop offset="55%" stop-color="#3b82f6" stop-opacity="0.14" />
+      <stop offset="100%" stop-color="#05070e" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="hGlow2" cx="65%" cy="60%" r="45%">
+      <stop offset="0%" stop-color="#a855f7" stop-opacity="0.32" />
+      <stop offset="100%" stop-color="#05070e" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="metalCyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="50%" stop-color="#3b82f6" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+    <linearGradient id="glassDark" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1e293b" stop-opacity="0.92" />
+      <stop offset="100%" stop-color="#090d1a" stop-opacity="0.96" />
+    </linearGradient>
+    <linearGradient id="cubeTop" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#67e8f9" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="cubeLeft" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#1d4ed8" />
+      <stop offset="100%" stop-color="#0f172a" />
+    </linearGradient>
+    <linearGradient id="cubeRight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#7c3aed" />
+      <stop offset="100%" stop-color="#1e1b4b" />
+    </linearGradient>
+  </defs>
+
+  <!-- Ambient Volumetric Glows -->
+  <circle cx="400" cy="330" r="320" fill="url(#hGlow1)" />
+  <circle cx="480" cy="380" r="260" fill="url(#hGlow2)" />
+
+  <!-- 3D Orbital Rings -->
+  <ellipse cx="400" cy="350" rx="290" ry="95" transform="rotate(-14 400 350)" stroke="url(#metalCyan)" stroke-opacity="0.32" stroke-width="1.5" stroke-dasharray="8 6" />
+  <ellipse cx="400" cy="350" rx="240" ry="75" transform="rotate(16 400 350)" stroke="#a855f7" stroke-opacity="0.28" stroke-width="1.5" />
+
+  <!-- 3D Isometric Platform Base -->
+  <g transform="translate(150, 380)">
+    <polygon points="250,0 500,115 250,230 0,115" fill="url(#glassDark)" stroke="url(#metalCyan)" stroke-width="2" />
+    <polygon points="250,20 465,115 250,210 35,115" fill="rgba(56,189,248,0.05)" stroke="rgba(139,92,246,0.35)" stroke-width="1" />
+    <!-- 3D Extruded Edge -->
+    <polygon points="0,115 250,230 250,252 0,137" fill="#0b1226" stroke="#1e293b" />
+    <polygon points="500,115 250,230 250,252 500,137" fill="#13102e" stroke="#1e293b" />
+  </g>
+
+  <!-- Center 3D Glass Laptop / Engine Terminal -->
+  <g transform="translate(225, 175)">
+    <!-- Screen Back & Bezel -->
+    <polygon points="40,10 320,10 345,195 15,195" fill="url(#glassDark)" stroke="url(#metalCyan)" stroke-width="2.5" />
+    <!-- Screen Inner Glow -->
+    <polygon points="52,24 308,24 328,180 32,180" fill="#050917" />
+    <!-- 3D UI Inside Screen -->
+    <rect x="64" y="42" width="120" height="12" rx="4" fill="url(#metalCyan)" />
+    <rect x="64" y="64" width="160" height="7" rx="3.5" fill="#334155" />
+    <rect x="64" y="80" width="130" height="7" rx="3.5" fill="#334155" />
+    <path d="M68 155 L110 120 L150 138 L205 95 L255 112" stroke="#06b6d4" stroke-width="3" stroke-linecap="round" />
+    <circle cx="255" cy="112" r="6" fill="#38bdf8" />
+    <!-- Mini 3D Wireframe Cube inside viewport -->
+    <g transform="translate(230, 40)">
+      <polygon points="28,0 56,15 56,45 28,60 0,45 0,15" fill="rgba(168,85,247,0.18)" stroke="#c084fc" stroke-width="1.8" />
+      <path d="M28 0V30M28 30L56 15M28 30L0 15" stroke="#38bdf8" stroke-width="1.4" />
+    </g>
+    <!-- Laptop Keyboard Base -->
+    <polygon points="15,195 345,195 390,265 -30,265" fill="#0e162c" stroke="url(#metalCyan)" stroke-width="2" />
+    <polygon points="25,205 335,205 365,248 -5,248" fill="rgba(56,189,248,0.08)" />
+    <rect x="135" y="250" width="90" height="10" rx="3" fill="rgba(139,92,246,0.35)" />
+  </g>
+
+  <!-- Floating 3D Isometric Cube (Top Left) -->
+  <g transform="translate(95, 115)">
+    <polygon points="48,0 96,26 48,52 0,26" fill="url(#cubeTop)" />
+    <polygon points="0,26 48,52 48,104 0,78" fill="url(#cubeLeft)" />
+    <polygon points="96,26 48,52 48,104 96,78" fill="url(#cubeRight)" />
+    <polygon points="48,0 96,26 96,78 48,104 0,78 0,26" stroke="#67e8f9" stroke-opacity="0.6" stroke-width="1.5" fill="none" />
+  </g>
+
+  <!-- Floating 3D Game Controller (Bottom Left) -->
+  <g transform="translate(70, 345) rotate(-10)">
+    <path d="M45 20 C18 20, 4 46, 8 78 C11 102, 28 108, 42 94 L60 76 H148 L166 94 C180 108, 197 102, 200 78 C204 46, 190 20, 163 20 Z" fill="url(#glassDark)" stroke="url(#metalCyan)" stroke-width="3" />
+    <circle cx="58" cy="52" r="14" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="2" />
+    <path d="M58 43V61M49 52H67" stroke="#67e8f9" stroke-width="3" stroke-linecap="round" />
+    <circle cx="148" cy="44" r="5" fill="#38bdf8" />
+    <circle cx="160" cy="53" r="5" fill="#a855f7" />
+    <circle cx="148" cy="62" r="5" fill="#06b6d4" />
+    <circle cx="136" cy="53" r="5" fill="#6366f1" />
+    <rect x="90" y="46" width="28" height="10" rx="5" fill="#1e293b" stroke="#6366f1" stroke-width="1.5" />
+  </g>
+
+  <!-- Floating 3D Smartphone / App Card (Right) -->
+  <g transform="translate(555, 190) rotate(8)">
+    <rect width="128" height="232" rx="22" fill="url(#glassDark)" stroke="url(#metalCyan)" stroke-width="2.5" />
+    <rect x="44" y="10" width="40" height="5" rx="2.5" fill="#1e293b" />
+    <rect x="16" y="32" width="96" height="68" rx="12" fill="rgba(56,189,248,0.16)" stroke="#38bdf8" stroke-width="1.2" />
+    <circle cx="64" cy="66" r="18" fill="url(#metalCyan)" opacity="0.85" />
+    <rect x="16" y="114" width="96" height="12" rx="4" fill="#1e293b" />
+    <rect x="16" y="136" width="72" height="10" rx="4" fill="#334155" />
+    <rect x="16" y="162" width="44" height="48" rx="10" fill="rgba(56,189,248,0.18)" stroke="#38bdf8" stroke-width="1" />
+    <rect x="68" y="162" width="44" height="48" rx="10" fill="rgba(168,85,247,0.18)" stroke="#a855f7" stroke-width="1" />
+  </g>
+
+  <!-- Floating 3D Spheres & Glowing Particles -->
+  <circle cx="610" cy="115" r="22" fill="url(#metalCyan)" opacity="0.85" />
+  <circle cx="603" cy="108" r="7" fill="#ffffff" opacity="0.45" />
+  <circle cx="145" cy="545" r="14" fill="#a855f7" opacity="0.8" />
+  <circle cx="675" cy="510" r="10" fill="#06b6d4" opacity="0.8" />
+</svg>

@@ -1,7 +1,8 @@
 import React, { useEffect, useRef, useState } from 'react';
 import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
-import { ArrowRight, Code2, Gamepad2, Laptop, Sparkles, Cpu } from 'lucide-react';
+import { ArrowRight, Code2, Gamepad2, Laptop, Sparkles } from 'lucide-react';
+import MagneticButton from '../common/MagneticButton';
 
 export default function HeroSection() {
   const canvasRef = useRef(null);
@@ -16,7 +17,7 @@ export default function HeroSection() {
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
 
-    const particleCount = Math.min(55, Math.floor(width / 26));
+    const particleCount = Math.min(36, Math.floor(width / 38));
     const particles = Array.from({ length: particleCount }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
@@ -32,6 +33,10 @@ export default function HeroSection() {
     window.addEventListener('resize', handleResize);
 
     const render = () => {
+      if (document.hidden) {
+        animId = requestAnimationFrame(render);
+        return;
+      }
       ctx.clearRect(0, 0, width, height);
       for (let i = 0; i < particles.length; i++) {
         const p = particles[i];
@@ -116,11 +121,11 @@ export default function HeroSection() {
               initial={{ opacity: 0, y: 28 }}
               animate={{ opacity: 1, y: 0 }}
               transition={{ duration: 0.65, delay: 0.1 }}
-              className="font-display text-4xl sm:text-5xl md:text-6xl xl:text-[4rem] font-bold tracking-tight text-white leading-[1.06]"
+              className="font-display text-4xl sm:text-5xl md:text-6xl xl:text-[3.85rem] font-bold tracking-tight text-white leading-[1.06]"
             >
               WE BUILD{' '}
               <span className="gradient-text">DIGITAL EXPERIENCES</span>{' '}
-              THAT INSPIRE.
+              THAT DRIVE THE FUTURE
             </motion.h1>
 
             <motion.p
@@ -129,7 +134,7 @@ export default function HeroSection() {
               transition={{ duration: 0.65, delay: 0.2 }}
               className="text-lg sm:text-xl text-slate-300/90 leading-relaxed max-w-2xl"
             >
-              From immersive games to powerful websites, we transform creative ideas into extraordinary digital products.
+              We transform ambitious ideas into powerful websites, mobile applications, games and innovative digital solutions.
             </motion.p>
 
             <motion.div
@@ -138,20 +143,24 @@ export default function HeroSection() {
               transition={{ duration: 0.65, delay: 0.3 }}
               className="flex flex-wrap items-center gap-4 pt-2"
             >
-              <Link
-                to="/services"
-                className="group inline-flex items-center gap-2.5 px-7 py-4 rounded-full text-sm sm:text-base font-semibold text-white bg-gradient-to-r from-cyan-500 via-blue-600 to-purple-600 hover:from-cyan-400 hover:to-purple-500 shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:shadow-[0_0_40px_rgba(139,92,246,0.55)] hover:-translate-y-0.5 transition-all duration-200"
-              >
-                Explore Our Services
-                <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-              </Link>
+              <MagneticButton>
+                <Link
+                  to="/services"
+                  className="group inline-flex items-center gap-2.5 px-7 py-4 rounded-full text-sm sm:text-base font-semibold text-white bg-gradient-to-r from-cyan-500 via-blue-600 to-purple-600 hover:from-cyan-400 hover:to-purple-500 shadow-[0_0_30px_rgba(56,189,248,0.4)] hover:shadow-[0_0_40px_rgba(139,92,246,0.55)] transition-all duration-200"
+                >
+                  Explore Our Services
+                  <ArrowRight className="w-4 h-4 group-hover:translate-x-1 transition-transform" />
+                </Link>
+              </MagneticButton>
 
-              <Link
-                to="/contact"
-                className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full text-sm sm:text-base font-semibold text-slate-100 bg-slate-900/70 border border-white/15 hover:border-cyan-400/50 hover:bg-slate-800/80 backdrop-blur-md hover:-translate-y-0.5 transition-all duration-200"
-              >
-                Let&apos;s Discuss Your Project
-              </Link>
+              <MagneticButton>
+                <Link
+                  to="/contact"
+                  className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full text-sm sm:text-base font-semibold text-slate-100 bg-slate-900/70 border border-white/15 hover:border-cyan-400/50 hover:bg-slate-800/80 backdrop-blur-md transition-all duration-200"
+                >
+                  Start Your Project
+                </Link>
+              </MagneticButton>
             </motion.div>
 
             {/* Tech Capabilities Strip */}
@@ -184,53 +193,16 @@ export default function HeroSection() {
               className="relative w-full max-w-[430px] h-full flex items-center justify-center"
             >
               {/* Glowing Core Sphere */}
-              <div className="absolute w-64 h-64 rounded-full bg-gradient-to-tr from-cyan-500/25 via-blue-600/20 to-purple-600/30 blur-2xl animate-pulse" />
+              <div className="absolute w-72 h-72 rounded-full bg-gradient-to-tr from-cyan-500/25 via-blue-600/20 to-purple-600/30 blur-2xl animate-pulse" />
 
-              {/* Center Holographic Core Card */}
-              <motion.div
-                animate={{ y: [-8, 8, -8] }}
+              {/* Main 3D Tech Scene Image */}
+              <motion.img
+                src="/images/3d/hero-3d-scene.svg"
+                alt="3D Technology, Game Controller, Laptop and Holographic Interface"
+                animate={{ y: [-10, 10, -10] }}
                 transition={{ duration: 5.5, repeat: Infinity, ease: 'easeInOut' }}
-                className="relative z-20 w-72 sm:w-80 rounded-3xl gradient-border-card p-6 shadow-2xl"
-              >
-                <div className="flex items-center justify-between mb-5">
-                  <div className="flex items-center gap-2">
-                    <span className="w-2.5 h-2.5 rounded-full bg-cyan-400 animate-ping" />
-                    <span className="font-mono text-xs text-cyan-300">ENGINE_CORE // 60FPS</span>
-                  </div>
-                  <Cpu className="w-5 h-5 text-purple-400" />
-                </div>
-
-                {/* 3D Isometric Wireframe Cube SVG */}
-                <div className="my-4 flex justify-center">
-                  <svg viewBox="0 0 180 140" className="w-44 h-32" fill="none">
-                    <defs>
-                      <linearGradient id="heroCube" x1="0" y1="0" x2="180" y2="140" gradientUnits="userSpaceOnUse">
-                        <stop offset="0%" stopColor="#38bdf8" />
-                        <stop offset="100%" stopColor="#a855f7" />
-                      </linearGradient>
-                    </defs>
-                    <polygon
-                      points="90,12 145,42 145,98 90,128 35,98 35,42"
-                      fill="rgba(56,189,248,0.08)"
-                      stroke="url(#heroCube)"
-                      strokeWidth="2.2"
-                    />
-                    <path d="M90 12V70M90 70L145 42M90 70L35 42" stroke="#38bdf8" strokeWidth="1.6" />
-                    <circle cx="90" cy="70" r="10" fill="#06b6d4" opacity="0.85" />
-                  </svg>
-                </div>
-
-                <div className="grid grid-cols-2 gap-2.5 text-xs font-mono">
-                  <div className="rounded-xl bg-white/5 border border-white/10 p-2.5">
-                    <div className="text-slate-400">GAMES</div>
-                    <div className="text-cyan-300 font-semibold mt-0.5">2D / 3D / MP</div>
-                  </div>
-                  <div className="rounded-xl bg-white/5 border border-white/10 p-2.5">
-                    <div className="text-slate-400">WEB &amp; APP</div>
-                    <div className="text-purple-300 font-semibold mt-0.5">Next.js / Native</div>
-                  </div>
-                </div>
-              </motion.div>
+                className="relative z-20 w-full max-w-[440px] h-auto drop-shadow-[0_25px_55px_rgba(56,189,248,0.28)] select-none"
+              />
 
               {/* Floating Game Controller Element */}
               <motion.div

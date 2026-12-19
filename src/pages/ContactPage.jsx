@@ -5,7 +5,7 @@ import ContactSection from '../components/sections/ContactSection';
 export default function ContactPage() {
   return (
     <PageWrapper>
-      <div className="pt-20">
+      <div className="pt-28">
         <ContactSection />
       </div>
     </PageWrapper>

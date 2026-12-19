@@ -3,7 +3,6 @@ import { Link } from 'react-router-dom';
 import { motion } from 'framer-motion';
 import { Gamepad2, Sparkles, ArrowRight, Check } from 'lucide-react';
 import SectionHeading from '../common/SectionHeading';
-import { GameShowcaseVisual } from '../visuals/TechIllustrations';
 import { GAME_DEV_PROCESS, GAME_SHOWCASE_ITEMS } from '../../data/companyData';
 
 export default function GameShowcaseSection() {
@@ -34,9 +33,12 @@ export default function GameShowcaseSection() {
               className="group gradient-border-card rounded-3xl overflow-hidden flex flex-col hover:scale-[1.015] transition-transform duration-300"
             >
               <div className="relative h-64 sm:h-72 overflow-hidden bg-slate-950">
-                <div className="w-full h-full group-hover:scale-105 transition-transform duration-700">
-                  <GameShowcaseVisual mode={item.mode} />
-                </div>
+                <img
+                  src={item.mode === '3d' ? '/images/3d/game-3d-cyber.svg' : '/images/3d/game-3d-fantasy.svg'}
+                  alt={item.title}
+                  loading="lazy"
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-700"
+                />
                 <div className="absolute inset-0 bg-gradient-to-t from-[#0d1224] via-transparent to-transparent" />
                 <div className="absolute top-4 left-4 inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-slate-950/80 border border-cyan-400/35 text-xs font-mono text-cyan-300 backdrop-blur-md">
                   <Gamepad2 className="w-3.5 h-3.5" />

@@ -8,6 +8,9 @@ import {
   Palette,
   Cpu,
   TrendingUp,
+  ShoppingBag,
+  Search,
+  Bot,
   ArrowUpRight,
   CheckCircle2,
 } from 'lucide-react';
@@ -22,6 +25,9 @@ const ICON_MAP = {
   Palette,
   Cpu,
   TrendingUp,
+  ShoppingBag,
+  Search,
+  Bot,
 };
 
 export default function ServicesSection() {
@@ -85,7 +91,7 @@ export default function ServicesSection() {
                       to={`/services#${service.slug}`}
                       className="inline-flex items-center gap-2 text-sm font-semibold text-cyan-300 hover:text-white transition-colors group/btn"
                     >
-                      Learn More
+                      Explore More
                       <ArrowUpRight className="w-4 h-4 group-hover/btn:translate-x-0.5 group-hover/btn:-translate-y-0.5 transition-transform" />
                     </Link>
                   </div>

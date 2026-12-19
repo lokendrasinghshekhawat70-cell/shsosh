@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" fill="none">
+  <defs>
+    <linearGradient id="g2dBg" x1="0" y1="0" x2="0" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#070518" />
+      <stop offset="100%" stop-color="#170c38" />
+    </linearGradient>
+  </defs>
+  <rect width="800" height="500" fill="url(#g2dBg)" />
+  <circle cx="570" cy="140" r="95" fill="#06b6d4" opacity="0.18" />
+  <circle cx="570" cy="140" r="62" fill="#38bdf8" opacity="0.28" stroke="#38bdf8" stroke-width="2" />
+  <!-- 3D Floating Islands & Monoliths -->
+  <polygon points="150,240 280,190 410,240 280,295" fill="#131c3d" stroke="#38bdf8" stroke-width="2" />
+  <polygon points="150,240 280,295 280,340 150,275" fill="#0b1024" />
+  <polygon points="410,240 280,295 280,340 410,275" fill="#19133d" />
+  <!-- Glowing 3D Crystal -->
+  <g transform="translate(245, 95)">
+    <polygon points="35,0 65,45 35,125 5,45" fill="rgba(168,85,247,0.35)" stroke="#c084fc" stroke-width="2" />
+    <path d="M35 0V125" stroke="#38bdf8" stroke-width="1.5" />
+  </g>
+  <!-- Second Island -->
+  <polygon points="470,310 590,265 710,310 590,355" fill="#131c3d" stroke="#a855f7" stroke-width="2" />
+  <polygon points="470,310 590,355 590,390 470,340" fill="#0b1024" />
+  <polygon points="710,310 590,355 590,390 710,340" fill="#19133d" />
+  <!-- Fireflies -->
+  <circle cx="140" cy="140" r="4" fill="#38bdf8" />
+  <circle cx="440" cy="150" r="3" fill="#c084fc" />
+  <circle cx="670" cy="240" r="4" fill="#06b6d4" />
+</svg>

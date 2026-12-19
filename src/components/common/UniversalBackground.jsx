@@ -12,7 +12,7 @@ export default function UniversalBackground() {
     let width = (canvas.width = window.innerWidth);
     let height = (canvas.height = window.innerHeight);
 
-    const starCount = Math.min(180, Math.floor((width * height) / 9500));
+    const starCount = Math.min(110, Math.floor((width * height) / 14000));
     const stars = Array.from({ length: starCount }, () => ({
       x: Math.random() * width,
       y: Math.random() * height,
@@ -40,6 +40,10 @@ export default function UniversalBackground() {
     window.addEventListener('resize', handleResize);
 
     const render = () => {
+      if (document.hidden) {
+        animId = requestAnimationFrame(render);
+        return;
+      }
       frame += 1;
       ctx.clearRect(0, 0, width, height);
 
@@ -122,12 +126,12 @@ export default function UniversalBackground() {
   return (
     <div
       aria-hidden="true"
-      className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[radial-gradient(ellipse_at_top,_#0c1433_0%,_#050711_55%,_#020308_100%)]"
+      className="pointer-events-none fixed inset-0 z-0 overflow-hidden bg-[radial-gradient(ellipse_at_top,_#0b1430_0%,_#06070c_54%,_#020308_100%)]"
     >
       {/* Deep Cosmic Nebula Clouds */}
-      <div className="absolute -top-40 -left-32 w-[620px] h-[620px] rounded-full bg-indigo-600/18 blur-[160px] animate-float-slow" />
+      <div className="absolute -top-40 -left-32 w-[620px] h-[620px] rounded-full bg-blue-600/16 blur-[170px] animate-float-slow" />
       <div className="absolute top-1/3 -right-32 w-[560px] h-[560px] rounded-full bg-cyan-500/14 blur-[160px] animate-float-slow" />
-      <div className="absolute -bottom-40 left-1/4 w-[650px] h-[650px] rounded-full bg-purple-700/18 blur-[170px] animate-float-slow" />
+      <div className="absolute -bottom-40 left-1/4 w-[650px] h-[650px] rounded-full bg-violet-600/16 blur-[170px] animate-float-slow" />
 
       {/* Faint Celestial Orbital Rings */}
       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[900px] h-[900px] rounded-full border border-cyan-400/[0.04]" />
